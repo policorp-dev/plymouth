@@ -1,3 +1,9 @@
+plymouth (26.Policorp-3) stable; urgency=medium
+
+  * Rebuild
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Fri, 27 Nov 2026 18:41:46 +0000
+
 plymouth (24.Policorp-3) stable; urgency=medium
 
   * fix update panel
